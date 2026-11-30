@@ -32,13 +32,13 @@ concurrency:
 
 jobs:
   desktop:
-    # v0.73.0. Keep this SHA and smrt_desktop_version in step with the app's pins.
-    uses: happyvertical/smrt/.github/workflows/desktop-consumer-build.yml@d0db154ac0540afef05bfab1e523861020bada12
+    # v0.74.2. Keep this SHA and smrt_desktop_version in step with the app's pins.
+    uses: happyvertical/smrt/.github/workflows/desktop-consumer-build.yml@b5808529a1befb792b75ce02e3adbf4fa9769b6b
     with:
       app_dir: apps/app
       targets: aarch64-apple-darwin,x86_64-unknown-linux-gnu
       bridge_path: apps/app/node_modules/@happyvertical/smrt-app-cli/dist/bin/smrt-mcp-bridge.mjs
-      smrt_desktop_version: 0.73.0
+      smrt_desktop_version: 0.74.2
       release: ${{ github.event_name == 'workflow_dispatch' && inputs.release }}
     # Release secrets live in this repository's `desktop-release` environment.
     secrets: inherit
