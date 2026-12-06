@@ -1,0 +1,15 @@
+name: arthur
+repository: happyvertical/arthur
+tracker:
+  provider: github
+kind: desktop-app
+product_type: oss-app
+license: MIT
+default_branch: main
+stage: pre-alpha
+validation:
+  commands:
+    - pnpm lint
+    - pnpm typecheck
+    - pnpm build
+    - pnpm test:app
