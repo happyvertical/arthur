@@ -34,3 +34,12 @@ Nothing is set up yet. Each option needs a decision from the domain owner.
 | GitHub Pages           | A Pages source (a deploy workflow publishing `apps/web/build`), a `CNAME` for the domain, and a DNS `CNAME` record pointing at the GitHub Pages host. |
 | Any static host or CDN | A build step running `pnpm build`, the `apps/web/build` folder as the publish directory, and a DNS record pointing the subdomain at the host.         |
 | Own web server         | A copy of `apps/web/build` in the web root, TLS for the subdomain, and a DNS record for it.                                                           |
+
+## Brand assets (draft)
+
+`static/brand/` holds the draft logo set: full lockup, icon, and light, dark and monochrome
+variants, each as SVG and PNG. They are drafts pending owner sign-off. The icon is the existing
+favicon mark. The PNGs, `favicon.ico`, the touch and manifest icons and `og.png` (1200x630) were
+rendered from the SVGs with headless Chrome. Edit the SVG, then re-render at the same sizes. The
+lockup text uses the site's serif font stack, so convert it to outlines before the logo is
+signed off.
