@@ -43,3 +43,10 @@ favicon mark. The PNGs, `favicon.ico`, the touch and manifest icons and `og.png`
 rendered from the SVGs with headless Chrome. Edit the SVG, then re-render at the same sizes. The
 lockup text uses the site's serif font stack, so convert it to outlines before the logo is
 signed off.
+
+## Error page hosting
+
+`pnpm build` also writes `404.html`, which renders the site's not-found page. S3 and CloudFront only
+serve it for missing paths if the distribution maps 403 and 404 responses to `/404.html` with status
+404. That mapping lives in the hosting infrastructure, not in this repository; until it is set,
+missing paths still return a bare 403.

@@ -43,7 +43,7 @@
       and privacy policy govern what they do with it. HappyVertical does not receive it.
     </li>
     <li>
-      Arthur sends no analytics, usage data or crash reports today. If analytics or crash reporting is
+      Arthur sends no analytics, usage data or crash reports to HappyVertical today. If analytics or crash reporting is
       ever added, it will be opt-in and off by default.
     </li>
   </ul>

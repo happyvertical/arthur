@@ -43,7 +43,7 @@ pnpm dev:app</code></pre>
   </p>
   <h3>Does it send data anywhere?</h3>
   <p>
-    No analytics or crash reports. The assistant sends your prompts and the data it reads to your AI
+    Arthur sends no usage data or crash reports to HappyVertical. The assistant sends your prompts and the data it reads to your AI
     provider, under your own account. See the <a href="/privacy/">privacy policy</a>.
   </p>
   <h3>Does it work offline?</h3>
