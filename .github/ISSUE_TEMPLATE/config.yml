@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/happyvertical/arthur/blob/main/SECURITY.md
+    about: Do not open a public issue. Follow SECURITY.md to report privately.
+  - name: Ask a question
+    url: https://github.com/happyvertical/arthur/discussions
+    about: Questions and how-to help (once Discussions is enabled).
