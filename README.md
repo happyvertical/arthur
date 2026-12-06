@@ -57,9 +57,17 @@ pnpm build           # builds the site and the app
 Copy `apps/app/.env.example` to `apps/app/.env` to supply an assistant key. The app keeps its data
 in a local SQLite database in your operating system's data directory.
 
+## Help, security and policies
+
+- [Docs and help](https://arthur.happyvertical.com/docs/), including where your data lives.
+- [SUPPORT.md](SUPPORT.md): best-effort community support, no SLA.
+- [SECURITY.md](SECURITY.md): report vulnerabilities privately.
+- [Privacy](https://arthur.happyvertical.com/privacy/) and [Terms](https://arthur.happyvertical.com/terms/) (drafts, pending legal review).
+- [Screenshot plan](docs/screenshots.md): there are no screenshots yet.
+
 ## Contributing and issues
 
-Please [open an issue](https://github.com/happyvertical/arthur/issues) to report a problem or
+See [CONTRIBUTING.md](CONTRIBUTING.md). Please [open an issue](https://github.com/happyvertical/arthur/issues) to report a problem or
 suggest a change, and open a pull request against `main` with checks passing (`pnpm lint`,
 `pnpm typecheck`, `pnpm build`). Changes to the shared toolkit belong in the
 [smrt repository](https://github.com/happyvertical/smrt).
