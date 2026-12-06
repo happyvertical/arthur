@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Seo from '../lib/Seo.svelte';
   import Sketch from '../lib/Sketch.svelte';
 
   const repo = 'https://github.com/happyvertical/arthur';
@@ -6,20 +7,21 @@
   const tricia = 'https://tricia.happyvertical.com';
 </script>
 
-<svelte:head>
-  <title>Arthur: an app that builds itself from the smrt toolkit (in development)</title>
-  <meta
-    name="description"
-    content="Arthur is an open source desktop app for one person. He is being built to assemble a local business app from real smrt building blocks, one conversation at a time. In development: not released yet, nothing to download."
-  />
-</svelte:head>
+<Seo
+  title="Arthur: an app that builds itself from the smrt toolkit (in development)"
+  description="Arthur is an open source desktop app for one person. He is being built to assemble a local business app from real smrt building blocks, one conversation at a time. In development: not released yet, nothing to download."
+  path="/"
+/>
 
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
   <div class="wrap bar">
     <span class="mark">Arthur</span>
-    <a href={repo}>Source on GitHub</a>
+    <nav aria-label="Site">
+      <a href="/docs/">Docs</a>
+      <a href={repo}>Source on GitHub</a>
+    </nav>
   </div>
 </header>
 
@@ -154,6 +156,13 @@
 
 <footer class="foot">
   <div class="wrap">
+    <nav aria-label="Legal and help">
+      <a href="/docs/">Docs and help</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href={`${repo}/blob/main/SUPPORT.md`}>Support</a>
+      <a href={`${repo}/blob/main/SECURITY.md`}>Security</a>
+    </nav>
     <p>
       Arthur by HappyVertical. This page has no trackers, analytics or sign-up form.
     </p>
@@ -290,5 +299,14 @@
   }
   .foot p {
     margin: 0;
+  }
+  .bar nav,
+  .foot nav {
+    display: flex;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+  }
+  .foot nav {
+    margin-bottom: 0.75rem;
   }
 </style>
