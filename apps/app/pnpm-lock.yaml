@@ -25,7 +25,7 @@ importers:
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-app-runtime':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-approvals':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
@@ -34,25 +34,25 @@ importers:
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-chat':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-comments':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-commerce':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-config':
         specifier: 0.77.9
         version: 0.77.9
       '@happyvertical/smrt-content':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core':
         specifier: 0.77.9
         version: 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-desktop':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-education':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
@@ -61,7 +61,7 @@ importers:
         version: 0.77.9(@happyvertical/speech@0.123.0)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-expenses':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-facts':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
@@ -82,7 +82,7 @@ importers:
         version: 0.77.9(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-inventory':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-jobs':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
@@ -91,7 +91,7 @@ importers:
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-manufacturing':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-marketing':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
@@ -106,16 +106,16 @@ importers:
         version: 0.77.9(@happyvertical/speech@0.123.0)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-preferences':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-products':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-profiles':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-projects':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-properties':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
@@ -130,22 +130,22 @@ importers:
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-social':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-subscriptions':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-support':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-svelte':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tags':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-template-sveltekit':
         specifier: 0.77.9
-        version: 0.77.9(d0d69ea57bb200265184b77948597030)
+        version: 0.77.9(b226b44f4c25a67a1f111c93b664f08f)
       '@happyvertical/smrt-tenancy':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
@@ -163,17 +163,17 @@ importers:
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-video':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-voice':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-webhooks':
         specifier: 0.77.9
         version: 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
     devDependencies:
       '@happyvertical/smrt-cli':
         specifier: 0.77.9
-        version: 0.77.9(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(ws@8.23.0)(zod@4.6.7)
+        version: 0.77.9(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-vitest':
         specifier: 0.77.9
         version: 0.77.9(@noble/hashes@2.0.1)(@testing-library/dom@10.4.2)(supports-color@7.2.0)(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(vitest@4.1.10(@types/node@24.19.4)(happy-dom@20.14.6)(jsdom@29.1.1(@noble/hashes@2.0.1))(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(ws@8.23.0)(zod@4.6.7)
@@ -182,10 +182,10 @@ importers:
         version: 2.4.0
       '@sveltejs/adapter-node':
         specifier: ^5.5.7
-        version: 5.5.8(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))
+        version: 5.5.8(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))
       '@sveltejs/kit':
-        specifier: 2.70.3
-        version: 2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 3.1.1
+        version: 3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.0
         version: 7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -3178,16 +3178,16 @@ packages:
     peerDependencies:
       '@sveltejs/kit': ^2.4.0
 
-  '@sveltejs/kit@2.70.3':
-    resolution: {integrity: sha512-UDvEYuZqAMbfB/oXIoqKvbKcb7YczK5zYrzmsGV1zRJk03jntwp8dXiYoIJotxAndsKvcPFtx9H1GRSKFdSHgg==}
-    engines: {node: '>=18.13'}
+  '@sveltejs/kit@3.1.1':
+    resolution: {integrity: sha512-BiEMvekYXE9Gu/YhWJ/yJ0WDLH1PX/dmjuAeFp5rrtdmgdzkjt7DvimlSP+/U4tgposl7pkE20luHpcnc6BgRw==}
+    engines: {node: '>=22.17'}
     hasBin: true
     peerDependencies:
       '@opentelemetry/api': ^1.0.0
-      '@sveltejs/vite-plugin-svelte': ^3.0.0 || ^4.0.0-next.1 || ^5.0.0 || ^6.0.0-next.0 || ^7.0.0
-      svelte: ^4.0.0 || ^5.0.0-next.0
-      typescript: ^5.3.3 || ^6.0.0
-      vite: ^5.0.3 || ^6.0.0 || ^7.0.0-beta.0 || ^8.0.0
+      '@sveltejs/vite-plugin-svelte': ^7.0.0
+      svelte: ^5.57.1
+      typescript: ^6.0.0
+      vite: ^8.0.12
     peerDependenciesMeta:
       '@opentelemetry/api':
         optional: true
@@ -3294,9 +3294,6 @@ packages:
 
   '@types/content-type@1.1.9':
     resolution: {integrity: sha512-Hq9IMnfekuOCsEmYl4QX2HBrT+XsfXiupfrLLY8Dcf3Puf4BkBOxSbWYTITSOQAhJoYPBez+b4MJRpIYL65z8A==}
-
-  '@types/cookie@0.6.0':
-    resolution: {integrity: sha512-4Kh9a6B2bQciAhf7FSuMRRkUWecJgJu9nPnx3yzpsfXX/c50REIqpHY4C82bXP90qrLtXtkDxTZosYO3UpOwlA==}
 
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
@@ -3731,13 +3728,13 @@ packages:
     resolution: {integrity: sha512-D76uU73ulSXrD1UXF4KE2TMxVVwhsnCgfAyTg9k8P6KGZjlXKrOLe4dJQKI3Bxi5wjesZoFXJWElNWBjPZMbhg==}
     engines: {node: '>=6.6.0'}
 
-  cookie@0.6.0:
-    resolution: {integrity: sha512-U71cyTamuh1CRNCfpGY6to28lxvNwPG4Guz/EVjgf3Jmzv0vlDp1atT9eS5dDjMYHucpHbWns6Lwf3BKz6svdw==}
-    engines: {node: '>= 0.6'}
-
   cookie@0.7.2:
     resolution: {integrity: sha512-yki5XnKuf750l50uGTllt6kKILY4nQ1eNIQatoXEByZ5dWgnKqbnqmTrBE5B4N7lrMJKQ2ytWMiTO2o0v6Ew/w==}
     engines: {node: '>= 0.6'}
+
+  cookie@2.0.2:
+    resolution: {integrity: sha512-SL0cVuEdETEp7pN0FuZb01toc3vnODEfVUCooxG1SJN0yIirh7JMb9X9bvfCFf0vzzbT68RdbKDHYTiWy7a7iw==}
+    engines: {node: '>=22'}
 
   cors@2.8.6:
     resolution: {integrity: sha512-tJtZBBHA6vjIAaF6EnIaq6laBBP9aq/Y3ouVJjEfoHbRBcHBAHYcMh/w8LDrk2PvIMMq8gmopa5D4V8RmbrxGw==}
@@ -4681,10 +4678,6 @@ packages:
   keyv@5.6.0:
     resolution: {integrity: sha512-CYDD3SOtsHtyXeEORYRx2qBtpDJFjRTGXUtmNEMGyzYOKj1TE3tycdlho7kA1Ufx9OYWZzg52QFBGALTirzDSw==}
 
-  kleur@4.1.5:
-    resolution: {integrity: sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ==}
-    engines: {node: '>=6'}
-
   kuler@2.0.0:
     resolution: {integrity: sha512-Xq9nH7KlWZmXAtodXDDRE7vs6DU1gTU8zYDHDiWLSip45Egwq3plLHzPn27NgvzL2r1LMPC1vdqh98sQxtqj4A==}
 
@@ -4875,6 +4868,9 @@ packages:
 
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
+
+  magic-string@1.4.5:
+    resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
 
   mailparser@3.15.0:
     resolution: {integrity: sha512-vGKvLx7Hp9GEl0u+C/7V0v+ryYqwUksZSfNTvIqB8MM39AzQ5jrFgSxGXbpU9rVcDkt4hgRDVGneIme9oxLe3A==}
@@ -5612,9 +5608,6 @@ packages:
   serve-static@2.2.1:
     resolution: {integrity: sha512-xRXBn0pPqQTVQiC8wyQrKs2MOlX24zQ0POGaj0kultvoOCstBQM5yvOhAVSUwOMjQtTvsPWoNCHfPGwaaQJhTw==}
     engines: {node: '>= 18'}
-
-  set-cookie-parser@3.2.3:
-    resolution: {integrity: sha512-bDO7NdAkLprNt3BNl3LAh0oVnOS5+WspzxOxiboo7vRIyTqj2pvFmNWYEFynSGQgpJ+7yG/9nc/aSG20UDBUpg==}
 
   setprototypeof@1.2.0:
     resolution: {integrity: sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw==}
@@ -7844,7 +7837,7 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-app-runtime@0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-app-runtime@0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/encryption': 0.123.0(@types/node@24.19.4)(typescript@6.0.3)
       '@happyvertical/smrt-approvals': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
@@ -7857,7 +7850,7 @@ snapshots:
       '@happyvertical/sql': 0.123.0
     optionalDependencies:
       '@happyvertical/files': 0.123.0(supports-color@7.2.0)
-      '@sveltejs/kit': 2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+      '@sveltejs/kit': 3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@aws-sdk/client-sqs'
       - '@electric-sql/pglite'
@@ -7946,13 +7939,13 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-chat@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-chat@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/ai': 0.123.0(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/animation': 0.5.0(gsap@3.15.1)
       '@happyvertical/images': 0.123.0(sharp@0.35.5(@types/node@24.19.4))
       '@happyvertical/smrt-agents': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-app-runtime': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-app-runtime': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-assets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-config': 0.77.9
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
@@ -8002,18 +7995,18 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-cli@0.77.9(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-cli@0.77.9(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/ai': 0.123.0(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/encryption': 0.123.0(@types/node@24.19.4)(typescript@6.0.3)
       '@happyvertical/files': 0.123.0(supports-color@7.2.0)
       '@happyvertical/logger': 0.123.0
       '@happyvertical/smrt-agents': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-app-runtime': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-app-runtime': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-assets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-config': 0.77.9
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-desktop': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-desktop': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-dev-mcp': 0.77.9
       '@happyvertical/smrt-inference': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-ledgers': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
@@ -8083,7 +8076,7 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-commerce@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-commerce@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/accounting': 0.123.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       '@happyvertical/payments': 0.123.0(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)
@@ -8091,11 +8084,11 @@ snapshots:
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-jobs': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-ledgers': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-products': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-products': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-profiles': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-reports': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-subscriptions': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-types': 0.77.9
       '@happyvertical/smrt-ui': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(svelte@5.59.2)
@@ -8147,7 +8140,7 @@ snapshots:
       jiti: 2.7.0
       yaml: 2.9.1
 
-  '@happyvertical/smrt-content@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-content@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/ai': 0.123.0(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/documents': 0.123.0(@types/node@24.19.4)(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
@@ -8159,7 +8152,7 @@ snapshots:
       '@happyvertical/pdf': 0.67.2(@types/node@24.19.4)(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-agents': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-assets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-chat': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-chat': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-facts': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-images': 0.77.9(@happyvertical/speech@0.123.0)(@types/node@24.19.4)(gsap@3.15.1)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
@@ -8252,9 +8245,9 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-desktop@0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-desktop@0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
-      '@happyvertical/smrt-app-runtime': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-app-runtime': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
     transitivePeerDependencies:
       - '@aws-sdk/client-sqs'
       - '@electric-sql/pglite'
@@ -8371,10 +8364,10 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-expenses@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-expenses@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/smrt-assets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-commerce': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-commerce': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@noble/curves@2.0.1)(@noble/hashes@2.0.1)(@scure/bip32@2.0.1)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-types': 0.77.9
@@ -8651,11 +8644,11 @@ snapshots:
       - yauzl
       - zod
 
-  '@happyvertical/smrt-inventory@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-inventory@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/logger': 0.123.0
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-products': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-products': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-ui': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(svelte@5.59.2)
       '@happyvertical/sql': 0.123.0
@@ -8793,12 +8786,12 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-manufacturing@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-manufacturing@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/logger': 0.123.0
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-inventory': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-products': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-inventory': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-products': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-types': 0.77.9
       '@happyvertical/smrt-ui': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(svelte@5.59.2)
@@ -9025,11 +9018,11 @@ snapshots:
       - '@happyvertical/speech'
       - pdfjs-dist
 
-  '@happyvertical/smrt-preferences@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-preferences@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-inference': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-users': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/sql': 0.123.0
@@ -9069,7 +9062,7 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-products@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-products@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/ai': 0.123.0(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/files': 0.123.0(supports-color@7.2.0)
@@ -9077,7 +9070,7 @@ snapshots:
       '@happyvertical/smrt-assets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-scanner': 0.77.9
-      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-ui': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(svelte@5.59.2)
       '@happyvertical/smrt-web': 0.77.9(typescript@6.0.3)
@@ -9154,7 +9147,7 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-projects@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-projects@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/ai': 0.123.0(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/logger': 0.123.0
@@ -9164,7 +9157,7 @@ snapshots:
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-prompts': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-subscriptions': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-timesheets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-types': 0.77.9
@@ -9359,15 +9352,15 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-social@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-social@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/smrt-config': 0.77.9
-      '@happyvertical/smrt-content': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-content': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-secrets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-ui': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(svelte@5.59.2)
-      '@happyvertical/smrt-video': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-video': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/utils': 0.123.0
     optionalDependencies:
       svelte: 5.59.2
@@ -9441,14 +9434,14 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-support@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-support@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/logger': 0.123.0
-      '@happyvertical/smrt-chat': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-chat': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-jobs': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-messages': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-projects': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-projects': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-timesheets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-ui': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(svelte@5.59.2)
@@ -9491,10 +9484,10 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-svelte@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-svelte@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/logger': 0.123.0
-      '@happyvertical/smrt-chat': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-chat': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-fields': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-inference': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
@@ -9567,27 +9560,27 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-template-sveltekit@0.77.9(d0d69ea57bb200265184b77948597030)':
+  '@happyvertical/smrt-template-sveltekit@0.77.9(b226b44f4c25a67a1f111c93b664f08f)':
     dependencies:
       '@happyvertical/smrt-agents': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-app-cli': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-app-mcp': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-app-runtime': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-chat': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-app-runtime': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-chat': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-desktop': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-desktop': 0.77.9(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-inference': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-jobs': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-preferences': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-preferences': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-prompts': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
-      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-svelte': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/files@0.123.0(supports-color@7.2.0))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-types': 0.77.9
       '@happyvertical/smrt-ui': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(svelte@5.59.2)
       '@happyvertical/smrt-users': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-workflows': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/sql': 0.123.0
-      '@sveltejs/kit': 2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+      '@sveltejs/kit': 3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       ajv: 8.20.0
       svelte: 5.59.2
     transitivePeerDependencies:
@@ -9726,17 +9719,17 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-video@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-video@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/logger': 0.123.0
       '@happyvertical/smrt-assets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-config': 0.77.9
-      '@happyvertical/smrt-content': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-content': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-profiles': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-ui': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(svelte@5.59.2)
-      '@happyvertical/smrt-voice': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-voice': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/utils': 0.123.0
     optionalDependencies:
       svelte: 5.59.2
@@ -9814,11 +9807,11 @@ snapshots:
       - ws
       - zod
 
-  '@happyvertical/smrt-voice@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
+  '@happyvertical/smrt-voice@0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)':
     dependencies:
       '@happyvertical/smrt-assets': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-config': 0.77.9
-      '@happyvertical/smrt-content': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
+      '@happyvertical/smrt-content': 0.77.9(@happyvertical/encryption@0.123.0(@types/node@24.19.4)(typescript@6.0.3))(@happyvertical/speech@0.123.0)(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@24.19.4)(debug@4.4.3(supports-color@7.2.0))(gsap@3.15.1)(pdfjs-dist@6.1.200)(sharp@0.35.5(@types/node@24.19.4))(supports-color@7.2.0)(svelte@5.59.2)(typescript@6.0.3)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-core': 0.77.9(supports-color@7.2.0)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/smrt-tenancy': 0.77.9(@happyvertical/speech@0.123.0)(pdfjs-dist@6.1.200)(supports-color@7.2.0)(svelte@5.59.2)(ws@8.23.0)(zod@4.6.7)
       '@happyvertical/speech': 0.123.0
@@ -11273,29 +11266,25 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-node@5.5.8(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))':
+  '@sveltejs/adapter-node@5.5.8(@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))':
     dependencies:
       '@rollup/plugin-commonjs': 29.0.3(rollup@4.68.8)
       '@rollup/plugin-json': 6.1.0(rollup@4.68.8)
       '@rollup/plugin-node-resolve': 16.0.3(rollup@4.68.8)
       '@rollup/plugin-replace': 6.0.3(rollup@4.68.8)
-      '@sveltejs/kit': 2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
+      '@sveltejs/kit': 3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       rollup: 4.68.8
 
-  '@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
+  '@sveltejs/kit@3.1.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)))(svelte@5.59.2)(typescript@6.0.3)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
+      '@rolldown/pluginutils': 1.1.1
       '@standard-schema/spec': 1.1.0
-      '@sveltejs/acorn-typescript': 1.0.13(acorn@8.19.0)
       '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.59.2)(vite@8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
-      '@types/cookie': 0.6.0
-      acorn: 8.19.0
-      cookie: 0.6.0
+      cookie: 2.0.2
       devalue: 5.9.4
       esm-env: 1.2.2
-      kleur: 4.1.5
-      magic-string: 0.30.21
+      magic-string: 1.4.5
       mrmime: 2.0.1
-      set-cookie-parser: 3.2.3
       sirv: 3.0.2
       svelte: 5.59.2
       vite: 8.3.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)
@@ -11406,8 +11395,6 @@ snapshots:
       assertion-error: 2.0.1
 
   '@types/content-type@1.1.9': {}
-
-  '@types/cookie@0.6.0': {}
 
   '@types/deep-eql@4.0.2': {}
 
@@ -11830,9 +11817,9 @@ snapshots:
 
   cookie-signature@1.2.2: {}
 
-  cookie@0.6.0: {}
-
   cookie@0.7.2: {}
+
+  cookie@2.0.2: {}
 
   cors@2.8.6:
     dependencies:
@@ -12988,8 +12975,6 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  kleur@4.1.5: {}
-
   kuler@2.0.0: {}
 
   launder@1.7.2:
@@ -13152,6 +13137,10 @@ snapshots:
   lz-string@1.5.0: {}
 
   magic-string@0.30.21:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+
+  magic-string@1.4.5:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -13975,8 +13964,6 @@ snapshots:
       send: 1.2.1(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
-
-  set-cookie-parser@3.2.3: {}
 
   setprototypeof@1.2.0: {}
 
